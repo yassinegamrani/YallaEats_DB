@@ -18,10 +18,10 @@ CREATE TABLE plat (
     id SERIAL PRIMARY KEY,
     nom VARCHAR(50) NOT NULL,
     categorie categorie_enum NOT NULL,
-    prix INT CHECK(prix>0),
+    prix NUMERIC(4,2) CHECK(prix>0),
     temps_preparation INT CHECK (temps_preparation > 0),
     calories INT,
-    nombre_commandes INT DEFAULT 0 CHECK(nombre_commandes > 0 ),
+    nombre_commandes INT DEFAULT 0 CHECK(nombre_commandes >= 0 ),
     date_ajout DATE DEFAULT CURRENT_DATE,
     restaurant_id INT NOT NULL,
     FOREIGN KEY (restaurant_id) REFERENCES restaurant(id) ON DELETE CASCADE

@@ -1,8 +1,6 @@
 # 🍔 Yalla Eats — Base de Données Back-End
 
-![PostgreSQL](https://shields.io)
-![Docker](https://shields.io)
-![SQL](https://shields.io)
+
 
 > **Yalla Eats** est une jeune start-up de livraison de repas. Contrairement aux plateformes classiques, l'utilisateur choisit d'abord un **restaurant**, puis compose sa commande parmi sa carte (*Tajine, Pizza, Street food, Healthy, Dessert*).
 
