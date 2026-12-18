@@ -66,3 +66,38 @@ SELECT * FROM plat ORDER BY categorie , nom;
 SELECT * FROM plat ORDER BY  date_ajout DESC LIMIT 10;
 
 
+
+-- la partie de calcule:
+-- query de compter nombre totale de plat
+SELECT COUNT(*) FROM plat ;
+
+
+-- query c'est de la moiyene avec de decimale
+SELECT ROUND(AVG(prix),2) FROM plat ;
+
+
+-- cette query de afficher le prix maximale et prix minimale 
+SELECT MIN(prix) FROM plat ;
+SELECT MAX(prix) FROM plat ;
+
+
+-- cette query c'est pour calculer la somme 
+SELECT SUM(PRIX) FROM plat;
+
+
+
+
+-- cette query pour calculer la somme de nombre de commandes
+SELECT SUM(nombre_commandes) AS totale_commandes FROM plat;
+
+
+
+-- cette query c'est pour calculer le temps total de préparation en heures.
+SELECT SUM(temps_preparation) * INTERVAL '1 minute' FROM plat ;
+
+
+-- cette query c'est pour calculer le coun de plat dans le restaurant 1
+SELECT COUNT(nom) FROM plat WHERE restaurant_id = 1 ;
+
+
+
